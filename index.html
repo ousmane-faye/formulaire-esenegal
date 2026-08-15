@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Sénégal - Connexion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- BARRE DU HAUT -->
+  <header class="navbar">
+    <img src="images/logo.png" alt="e-sénégal" class="logo-img" />
+    <a href="#" class="btn-retour">← Retour sur la page d'accueil</a>
+  </header>
+
+  <!-- CONTENU : 2 COLONNES -->
+  <main class="page">
+
+    <!-- COLONNE GAUCHE : Formulaire -->
+    <div class="colonne-gauche">
+      <div class="carte">
+
+        <p class="tagline">"Dalal ak Jamm ci E-Sénégal"</p>
+        <h1 class="titre">Connectez-vous à votre compte</h1>
+        <p class="sous-titre">Accédez à vos services et suivez vos démarches</p>
+
+        <div class="onglets">
+          <button class="btn-onglet actif" onclick="changerOnglet(this, 'telephone')">Téléphone</button>
+          <button class="btn-onglet inactif" onclick="changerOnglet(this, 'email')">Email</button>
+        </div>
+
+        <form onsubmit="return false">
+
+          <!-- Champ Téléphone -->
+          <div class="groupe" id="champ-telephone">
+            <label>Numéro de téléphone <span class="obligatoire">*</span></label>
+            <div class="champ-telephone">
+              <span class="pays">🇸🇳 +221 ▾</span>
+              <div class="separateur"></div>
+              <input type="tel" placeholder="70 123 45 67" />
+            </div>
+          </div>
+
+          <!-- Champ Email (caché par défaut) -->
+          <div class="groupe" id="champ-email" style="display:none;">
+            <label>Adresse email <span class="obligatoire">*</span></label>
+            <div class="champ-simple">
+              <input type="email" placeholder="exemple@email.com" />
+            </div>
+          </div>
+
+          <!-- Champ Mot de passe -->
+          <div class="groupe">
+            <label>Mot de passe <span class="obligatoire">*</span></label>
+            <div class="champ-mdp">
+              <input type="password" id="mdp" placeholder="Votre mot de passe" />
+              <span class="oeil" onclick="afficherMdp()">🙈</span>
+            </div>
+          </div>
+
+          <div class="mdp-oublie">
+            <a href="#">Mot de passe oublié ?</a>
+          </div>
+
+          <button class="btn-connexion" type="submit">Se connecter</button>
+
+        </form>
+
+        <p class="creer-compte">
+          Vous n'avez pas encore de compte ? <a href="#">Créer un compte</a>
+        </p>
+
+      </div>
+    </div>
+
+    <!-- COLONNE DROITE : Illustration -->
+    <div class="colonne-droite">
+      <img src="images/cercle.png" alt="" class="cercle" />
+      <img src="images/homme.png" alt="illustration" class="img-homme" />
+    </div>
+
+  </main>
+
+  <script src="images/script.js"></script>
+
+</body>
+</html>
